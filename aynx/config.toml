@@ -1,0 +1,9 @@
+[ib]
+host = "127.0.0.1"
+port = 7497
+client_id = 1
+
+[watchlists]
+tech = ["AAPL", "MSFT", "GOOGL", "AMZN", "NVDA", "META", "TSLA"]
+finance = ["JPM", "GS", "BAC", "MS", "V", "MA"]
+energy = ["XOM", "CVX", "COP", "SLB", "EOG"]

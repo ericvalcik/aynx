@@ -1,0 +1,21 @@
+[project]
+name = "aynx"
+version = "0.1.0"
+description = "Keyboard-driven terminal portfolio tracker"
+requires-python = ">=3.11"
+dependencies = [
+    "textual>=1.0.0",
+    "aiosqlite>=0.20.0",
+    "pandas>=2.0.0",
+]
+
+[project.optional-dependencies]
+ib = ["ib_async>=1.0.0"]
+ta = ["pandas-ta>=0.3.14b1"]
+
+[project.scripts]
+aynx = "aynx.main:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
